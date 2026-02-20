@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portfolio.css">
+<body class="baagh">
+  <!-- <h1>this is contact page</h1> -->
+  <nav>
+    <div class="nav-container">
+        <div class="logo">
+    <img src="logo.png"alt="this is my vanja">
+
+    
+
+        </div>
+        <div class="menu">
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="signin.html">Sign in</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+ </nav>
+ <section class="contact-body">
+    <div class="contact-box">
+        <h1>Contact me</h1>
+        <form action="">
+            <div class="form-group">
+                <label for="name" >Name:</label>
+                <input type="text" placeholder="Enter your name"id="name">
+                <span id="nameError" style="color:red;"></span>
+                <!-- <input type="text" placeholder="Enter your name"id="name" required> -->
+            </div>
+
+            <div class="form-group">
+                <label for="">Address:</label>
+                <input type="text" placeholder="Input your address" id="Address">
+                 <span id="address" style="color:red;"></span>
+                </div>
+                <div>
+                <label for="message">Message</label>
+                 <textarea name="" id=""></textarea>
+                 </div>
+                <div class="make-group">
+                <label for="">Phone.no:</label>
+                <input type="password" required>
+                </div>  
+                <div class="form-group">
+                  <label for="">Email:</label>
+                  <input type="email" placeholder="........@gmail.com" id ="email">
+                  <span id="emailError" style="color:red;"></span>  
+                </div>
+                  <br>
+                <!-- <button onclick="changeName()">send message</button> -->
+                <button onclick="changeName()" >send message</button>
+                <!-- <button onclick="changeEmail()"></button> -->
+                
+        </form>
+        <!-- <button onclick="changeColor()">click to change color</button>
+        <button onclick="changeFont()">click to change color</button>
+        <button onclick="changeSize()">click to change color</button>
+        <p id="demo"> My name is Nischal</p>
+        <button onclick="changeAlert()">send alert</button>
+
+         <button onclick="Nischal()">changeColor</button>
+         <BUtton onclick="number()">numbers</BUtton> -->
+    </div>
+  
+ </section> 
+ <script src="script.js">
+    // // alert("Hello my name is ")
+    // let a=5;
+    // let b=6;
+    // let c= a+b;
+    // // alert(a+b)
+    // console.log("the sum of a+b is",c)
+//  function changeColor(){
+//   document.body.style.background="black";
+//  }
+//  function changeFont(){
+//     //  document.body.style.background="orange";
+//     // document.body.style.background="linear-gradient(to right,green,blue,yellow)";
+//     document.getElementById("demo").innerHTML="I am IT Student";
+//     const para =document.getElementById("demo")
+//     para.style.background="yellow";
+//     para.style.color="black";
+//     // para.style.="20px";
+//     para.style.fontSize="20px";
+//  }
+ function changeSize(){
+    document.body.style.background="red";
+ }
+ </script>    
+</body>
+</html>

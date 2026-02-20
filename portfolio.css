@@ -1,0 +1,101 @@
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 80vh;
+    min-width: none;
+    color: black;
+    padding-left: 40px;
+}
+.hero-text{
+    flex: 1;
+    /* padding: auto; */
+}
+.hero-text h1{
+    font-size: 50px;
+}
+.hero-text h1 span{
+color: aqua;
+}
+.hero-image{
+   flex: 1; 
+}
+.hero-image img{
+    width: auto;
+    border-radius: 20px;
+    height: 350px;
+    transition: 0.5s;
+}
+.hero-image img:hover{
+    transform: scale(1.5);
+}
+.hero-text button{
+    padding: 10PX;
+    background-color:blue;
+    color: aliceblue;
+    font-size: 10px;
+    border-radius: 6px;
+    cursor:pointer;
+}
+.hero-text button:hover{
+    background-color: rgb(113, 224, 224);
+    transform: translate(0.2s);
+
+}
+.contact-body{
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    height: 80vh;
+}
+.contact-box{
+    width: 360px;
+    padding: 40px;
+    background-color: rgba(210, 221, 221, 0.244);
+    box-shadow: 0px 0px 20px;
+    border-radius: 30px;
+    color: white;
+    backdrop-filter: blur(20px);
+    border: 1.5px solid black;
+    /* height: 400px; */
+}
+.contact-box h1{
+    text-align: center;
+    color: aquamarine;
+    margin-bottom: 10px;
+}
+.form-group{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+/* .form-group */
+.form-group textarea{
+    width: 100px;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid ;
+    font-size: 16px;
+}
+.contact-body button{
+    padding: 10px;
+    color: red;
+    margin: 2px;
+    border: 20px;
+    font-size: 15px;
+    border-radius:20px;
+}
+button:hover{
+    padding:10px;
+    color:rgb(229, 146, 14);
+    font-size: 15px;
+    background-color: blanchedalmond;
+    border: 10px;
+    /* width: 10px; */
+}
+.contact-box label{
+    display: block;
+}
+#demo{
+    color:red;
+}
